@@ -1,7 +1,7 @@
 {
   "version": 1,
   "course_sources": [],
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "skills": [
     {
       "id": "rules_file",
@@ -1234,8 +1234,8 @@
         "match": [
           "archify"
         ],
-        "stars": 101141,
-        "stars7d": 28653,
+        "stars": 101344,
+        "stars7d": 28856,
         "source_url": "https://github.com/tt-a1i/archify",
         "source_date": null,
         "source_type": "catalog",
@@ -1256,8 +1256,8 @@
         "match": [
           "claude-bughunter"
         ],
-        "stars": 26690,
-        "stars7d": 11518,
+        "stars": 27893,
+        "stars7d": 11028,
         "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
         "source_date": null,
         "source_type": "catalog",
@@ -1278,8 +1278,8 @@
         "match": [
           "superpowers"
         ],
-        "stars": 328697,
-        "stars7d": 5367,
+        "stars": 329472,
+        "stars7d": 5653,
         "source_url": "https://github.com/obra/superpowers",
         "source_date": null,
         "source_type": "catalog",
@@ -1300,31 +1300,9 @@
         "match": [
           "app-store-compliance"
         ],
-        "stars": 8231,
-        "stars7d": 5151,
+        "stars": 8936,
+        "stars7d": 5238,
         "source_url": "https://github.com/mjmirza/app-store-compliance",
-        "source_date": null,
-        "source_type": "catalog",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "mattpocock/skills",
-        "url": "https://github.com/mattpocock/skills",
-        "tagline": {
-          "en": "Design codebases and review implementations.",
-          "zh": "Design codebases and review implementations."
-        },
-        "match": [
-          "skills"
-        ],
-        "stars": 334523,
-        "stars7d": 5141,
-        "source_url": "https://github.com/mattpocock/skills",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1344,9 +1322,31 @@
         "match": [
           "diagram-design"
         ],
-        "stars": 74693,
-        "stars7d": 5130,
+        "stars": 75203,
+        "stars7d": 5144,
         "source_url": "https://github.com/cathrynlavery/diagram-design",
+        "source_date": null,
+        "source_type": "catalog",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "tagline": {
+          "en": "Design codebases and review implementations.",
+          "zh": "Design codebases and review implementations."
+        },
+        "match": [
+          "skills"
+        ],
+        "stars": 335189,
+        "stars7d": 5092,
+        "source_url": "https://github.com/mattpocock/skills",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1366,8 +1366,8 @@
         "match": [
           "last30days-skill"
         ],
-        "stars": 76605,
-        "stars7d": 4903,
+        "stars": 77143,
+        "stars7d": 4775,
         "source_url": "https://github.com/mvanhorn/last30days-skill",
         "source_date": null,
         "source_type": "catalog",
@@ -1388,8 +1388,8 @@
         "match": [
           "ponytail"
         ],
-        "stars": 200461,
-        "stars7d": 4460,
+        "stars": 201108,
+        "stars7d": 4466,
         "source_url": "https://github.com/DietrichGebert/ponytail",
         "source_date": null,
         "source_type": "catalog",
@@ -1410,8 +1410,8 @@
         "match": [
           "fast-anything"
         ],
-        "stars": 4590,
-        "stars7d": 4226,
+        "stars": 4805,
+        "stars7d": 4045,
         "source_url": "https://github.com/EL4CTEO/fast-anything",
         "source_date": null,
         "source_type": "catalog",
@@ -1432,31 +1432,9 @@
         "match": [
           "impeccable"
         ],
-        "stars": 118299,
-        "stars7d": 4018,
+        "stars": 118749,
+        "stars7d": 3982,
         "source_url": "https://github.com/pbakaus/impeccable",
-        "source_date": null,
-        "source_type": "catalog",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "erkamyaman/rust-anything",
-        "url": "https://github.com/erkamyaman/rust-anything",
-        "tagline": {
-          "en": "Port applications and functions to Rust.",
-          "zh": "Port applications and functions to Rust."
-        },
-        "match": [
-          "rust-anything"
-        ],
-        "stars": 10997,
-        "stars7d": 3957,
-        "source_url": "https://github.com/erkamyaman/rust-anything",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1476,9 +1454,53 @@
         "match": [
           "hyperframes"
         ],
-        "stars": 91799,
-        "stars7d": 3865,
+        "stars": 92369,
+        "stars7d": 3876,
         "source_url": "https://github.com/heygen-com/hyperframes",
+        "source_date": null,
+        "source_type": "catalog",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "erkamyaman/rust-anything",
+        "url": "https://github.com/erkamyaman/rust-anything",
+        "tagline": {
+          "en": "Port applications and functions to Rust.",
+          "zh": "Port applications and functions to Rust."
+        },
+        "match": [
+          "rust-anything"
+        ],
+        "stars": 11348,
+        "stars7d": 3630,
+        "source_url": "https://github.com/erkamyaman/rust-anything",
+        "source_date": null,
+        "source_type": "catalog",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "Nutlope/hallmark",
+        "url": "https://github.com/Nutlope/hallmark",
+        "tagline": {
+          "en": "Enforce design tokens and accessibility standards.",
+          "zh": "Enforce design tokens and accessibility standards."
+        },
+        "match": [
+          "hallmark"
+        ],
+        "stars": 62720,
+        "stars7d": 3444,
+        "source_url": "https://github.com/Nutlope/hallmark",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1498,34 +1520,12 @@
         "match": [
           "skills"
         ],
-        "stars": 201721,
-        "stars7d": 3460,
+        "stars": 202123,
+        "stars7d": 3376,
         "source_url": "https://github.com/anthropics/skills",
         "source_date": null,
         "source_type": "catalog",
         "task_category": "skills",
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "Nutlope/hallmark",
-        "url": "https://github.com/Nutlope/hallmark",
-        "tagline": {
-          "en": "Enforce design tokens and accessibility standards.",
-          "zh": "Enforce design tokens and accessibility standards."
-        },
-        "match": [
-          "hallmark"
-        ],
-        "stars": 62302,
-        "stars7d": 3458,
-        "source_url": "https://github.com/Nutlope/hallmark",
-        "source_date": null,
-        "source_type": "catalog",
-        "task_category": null,
         "compatibility": null,
         "caution": {
           "zh": "安装前请核对权限与来源",
@@ -1542,9 +1542,31 @@
         "match": [
           "unslop"
         ],
-        "stars": 22859,
-        "stars7d": 3335,
+        "stars": 23351,
+        "stars7d": 3371,
         "source_url": "https://github.com/heydamir/unslop",
+        "source_date": null,
+        "source_type": "catalog",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "tagline": {
+          "en": "Build, remix, and playtest browser games.",
+          "zh": "Build, remix, and playtest browser games."
+        },
+        "match": [
+          "opengame"
+        ],
+        "stars": 3220,
+        "stars7d": 3220,
+        "source_url": "https://github.com/nexu-io/opengame",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1564,8 +1586,8 @@
         "match": [
           "ui-ux-pro-max-skill"
         ],
-        "stars": 155395,
-        "stars7d": 3059,
+        "stars": 155753,
+        "stars7d": 3078,
         "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "source_date": null,
         "source_type": "catalog",
@@ -1586,8 +1608,8 @@
         "match": [
           "graphify"
         ],
-        "stars": 154423,
-        "stars7d": 3012,
+        "stars": 154795,
+        "stars7d": 2998,
         "source_url": "https://github.com/Graphify-Labs/graphify",
         "source_date": null,
         "source_type": "catalog",
@@ -1608,31 +1630,9 @@
         "match": [
           "security-audit-skill"
         ],
-        "stars": 79444,
-        "stars7d": 2964,
+        "stars": 79849,
+        "stars7d": 2976,
         "source_url": "https://github.com/cloudflare/security-audit-skill",
-        "source_date": null,
-        "source_type": "catalog",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "Leonxlnx/taste-skill",
-        "url": "https://github.com/Leonxlnx/taste-skill",
-        "tagline": {
-          "en": "Build company websites with cohesive visual design.",
-          "zh": "Build company websites with cohesive visual design."
-        },
-        "match": [
-          "taste-skill"
-        ],
-        "stars": 122494,
-        "stars7d": 2948,
-        "source_url": "https://github.com/Leonxlnx/taste-skill",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1652,8 +1652,8 @@
         "match": [
           "lemo-opuscar"
         ],
-        "stars": 22222,
-        "stars7d": 2910,
+        "stars": 22639,
+        "stars7d": 2935,
         "source_url": "https://github.com/lemomo-ai/lemo-opuscar",
         "source_date": null,
         "source_type": "catalog",
@@ -1676,9 +1676,31 @@
         "match": [
           "orca"
         ],
-        "stars": 143688,
-        "stars7d": 11762,
+        "stars": 145018,
+        "stars7d": 12100,
         "source_url": "https://github.com/stablyai/orca",
+        "source_date": null,
+        "source_type": "repository",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "Ebony-Vinyl/dsh-our-free-model",
+        "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+        "tagline": {
+          "en": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+          "zh": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap."
+        },
+        "match": [
+          "dsh-our-free-model"
+        ],
+        "stars": 90618,
+        "stars7d": 6687,
+        "source_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -1698,8 +1720,8 @@
         "match": [
           "firecrawl"
         ],
-        "stars": 212253,
-        "stars7d": 6134,
+        "stars": 212919,
+        "stars7d": 5946,
         "source_url": "https://github.com/firecrawl/firecrawl",
         "source_date": null,
         "source_type": "repository",
@@ -1720,8 +1742,8 @@
         "match": [
           "autoclip"
         ],
-        "stars": 18097,
-        "stars7d": 5294,
+        "stars": 18605,
+        "stars7d": 5217,
         "source_url": "https://github.com/zhouxiaoka/autoclip",
         "source_date": null,
         "source_type": "repository",
@@ -1742,31 +1764,9 @@
         "match": [
           "ponytail"
         ],
-        "stars": 200754,
-        "stars7d": 4433,
+        "stars": 201416,
+        "stars7d": 4571,
         "source_url": "https://github.com/DietrichGebert/ponytail",
-        "source_date": null,
-        "source_type": "repository",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "ccch1mneyyy/dsh-Go",
-        "url": "https://github.com/ccch1mneyyy/dsh-Go",
-        "tagline": {
-          "en": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-          "zh": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
-        },
-        "match": [
-          "dsh-go"
-        ],
-        "stars": 33919,
-        "stars7d": 4335,
-        "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -1786,9 +1786,31 @@
         "match": [
           "hyperframes"
         ],
-        "stars": 92041,
-        "stars7d": 4221,
+        "stars": 92658,
+        "stars7d": 4408,
         "source_url": "https://github.com/heygen-com/hyperframes",
+        "source_date": null,
+        "source_type": "repository",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "tagline": {
+          "en": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+          "zh": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+        },
+        "match": [
+          "dsh-go"
+        ],
+        "stars": 34559,
+        "stars7d": 4406,
+        "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -1808,8 +1830,8 @@
         "match": [
           "ecc"
         ],
-        "stars": 312439,
-        "stars7d": 4101,
+        "stars": 312954,
+        "stars7d": 3975,
         "source_url": "https://github.com/affaan-m/ECC",
         "source_date": null,
         "source_type": "repository",
@@ -1830,31 +1852,9 @@
         "match": [
           "deepseek-harness"
         ],
-        "stars": 288394,
-        "stars7d": 3328,
+        "stars": 288756,
+        "stars7d": 3220,
         "source_url": "https://github.com/deepseek-ai/deepseek-harness",
-        "source_date": null,
-        "source_type": "repository",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "kajisho5/ffmpeg-skill",
-        "url": "https://github.com/kajisho5/ffmpeg-skill",
-        "tagline": {
-          "en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-          "zh": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
-        },
-        "match": [
-          "ffmpeg-skill"
-        ],
-        "stars": 12274,
-        "stars7d": 3028,
-        "source_url": "https://github.com/kajisho5/ffmpeg-skill",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -1874,8 +1874,8 @@
         "match": [
           "graphify"
         ],
-        "stars": 154581,
-        "stars7d": 2989,
+        "stars": 154967,
+        "stars7d": 2947,
         "source_url": "https://github.com/Graphify-Labs/graphify",
         "source_date": null,
         "source_type": "repository",
@@ -1896,9 +1896,31 @@
         "match": [
           "taste-skill"
         ],
-        "stars": 122610,
-        "stars7d": 2890,
+        "stars": 123027,
+        "stars7d": 2940,
         "source_url": "https://github.com/Leonxlnx/taste-skill",
+        "source_date": null,
+        "source_type": "repository",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "tagline": {
+          "en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+          "zh": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+        },
+        "match": [
+          "ffmpeg-skill"
+        ],
+        "stars": 12620,
+        "stars7d": 2936,
+        "source_url": "https://github.com/kajisho5/ffmpeg-skill",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -1918,8 +1940,8 @@
         "match": [
           "deeptutor"
         ],
-        "stars": 64007,
-        "stars7d": 2671,
+        "stars": 64269,
+        "stars7d": 2683,
         "source_url": "https://github.com/HKUDS/DeepTutor",
         "source_date": null,
         "source_type": "repository",
@@ -1940,8 +1962,8 @@
         "match": [
           "archify"
         ],
-        "stars": 101211,
-        "stars7d": 2640,
+        "stars": 101433,
+        "stars7d": 2649,
         "source_url": "https://github.com/tt-a1i/archify",
         "source_date": null,
         "source_type": "repository",
@@ -1962,8 +1984,8 @@
         "match": [
           "paperclip"
         ],
-        "stars": 117870,
-        "stars7d": 2203,
+        "stars": 118195,
+        "stars7d": 2242,
         "source_url": "https://github.com/paperclipai/paperclip",
         "source_date": null,
         "source_type": "repository",
@@ -1984,8 +2006,8 @@
         "match": [
           "ppt-master"
         ],
-        "stars": 80967,
-        "stars7d": 1895,
+        "stars": 81190,
+        "stars7d": 1919,
         "source_url": "https://github.com/hugohe3/ppt-master",
         "source_date": null,
         "source_type": "repository",
@@ -2006,53 +2028,9 @@
         "match": [
           "agent-reach"
         ],
-        "stars": 115636,
-        "stars7d": 1879,
+        "stars": 115897,
+        "stars7d": 1893,
         "source_url": "https://github.com/Panniantong/Agent-Reach",
-        "source_date": null,
-        "source_type": "repository",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "thedotmack/claude-mem",
-        "url": "https://github.com/thedotmack/claude-mem",
-        "tagline": {
-          "en": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-          "zh": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More"
-        },
-        "match": [
-          "claude-mem"
-        ],
-        "stars": 120404,
-        "stars7d": 1576,
-        "source_url": "https://github.com/thedotmack/claude-mem",
-        "source_date": null,
-        "source_type": "repository",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "NousResearch/hermes-agent",
-        "url": "https://github.com/NousResearch/hermes-agent",
-        "tagline": {
-          "en": "The agent that grows with you",
-          "zh": "The agent that grows with you"
-        },
-        "match": [
-          "hermes-agent"
-        ],
-        "stars": 266753,
-        "stars7d": 1564,
-        "source_url": "https://github.com/NousResearch/hermes-agent",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -2072,8 +2050,8 @@
         "match": [
           "daily_stock_analysis"
         ],
-        "stars": 75160,
-        "stars7d": 1526,
+        "stars": 75343,
+        "stars7d": 1634,
         "source_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
         "source_date": null,
         "source_type": "repository",
@@ -2085,18 +2063,40 @@
         }
       },
       {
-        "name": "cheaper-inference/OmniRoute",
-        "url": "https://github.com/cheaper-inference/OmniRoute",
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
         "tagline": {
-          "en": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
-          "zh": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors"
+          "en": "The agent that grows with you",
+          "zh": "The agent that grows with you"
         },
         "match": [
-          "omniroute"
+          "hermes-agent"
         ],
-        "stars": 90929,
-        "stars7d": 1522,
-        "source_url": "https://github.com/cheaper-inference/OmniRoute",
+        "stars": 267007,
+        "stars7d": 1590,
+        "source_url": "https://github.com/NousResearch/hermes-agent",
+        "source_date": null,
+        "source_type": "repository",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "tagline": {
+          "en": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+          "zh": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More"
+        },
+        "match": [
+          "claude-mem"
+        ],
+        "stars": 120650,
+        "stars7d": 1584,
+        "source_url": "https://github.com/thedotmack/claude-mem",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -2109,7 +2109,7 @@
     ],
     "rotate": false,
     "source": "The Skill Leaderboard · GitHub",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-11-30",
     "origin": "public",
     "product": [
       {
@@ -2122,8 +2122,8 @@
         "match": [
           "opencode"
         ],
-        "stars": 229797,
-        "stars7d": 1377,
+        "stars": 230005,
+        "stars7d": 1412,
         "source_url": "https://github.com/anomalyco/opencode",
         "source_date": null,
         "source_type": "repository",
@@ -2144,8 +2144,8 @@
         "match": [
           "claude-code"
         ],
-        "stars": 157400,
-        "stars7d": 835,
+        "stars": 157507,
+        "stars7d": 812,
         "source_url": "https://github.com/anthropics/claude-code",
         "source_date": null,
         "source_type": "repository",
@@ -2166,8 +2166,8 @@
         "match": [
           "codex"
         ],
-        "stars": 136706,
-        "stars7d": 649,
+        "stars": 136787,
+        "stars7d": 642,
         "source_url": "https://github.com/openai/codex",
         "source_date": null,
         "source_type": "repository",
@@ -2188,8 +2188,8 @@
         "match": [
           "gemini-cli"
         ],
-        "stars": 109308,
-        "stars7d": 333,
+        "stars": 109379,
+        "stars7d": 379,
         "source_url": "https://github.com/google-gemini/gemini-cli",
         "source_date": null,
         "source_type": "repository",
@@ -2210,8 +2210,8 @@
         "match": [
           "openhands"
         ],
-        "stars": 94503,
-        "stars7d": 536,
+        "stars": 94561,
+        "stars7d": 482,
         "source_url": "https://github.com/OpenHands/OpenHands",
         "source_date": null,
         "source_type": "repository",
@@ -2232,8 +2232,8 @@
         "match": [
           "cline"
         ],
-        "stars": 71970,
-        "stars7d": 164,
+        "stars": 71989,
+        "stars7d": 165,
         "source_url": "https://github.com/cline/cline",
         "source_date": null,
         "source_type": "repository",
@@ -2254,8 +2254,8 @@
         "match": [
           "goose"
         ],
-        "stars": 57099,
-        "stars7d": 242,
+        "stars": 57138,
+        "stars7d": 262,
         "source_url": "https://github.com/aaif-goose/goose",
         "source_date": null,
         "source_type": "repository",
@@ -2276,8 +2276,8 @@
         "match": [
           "aider"
         ],
-        "stars": 50289,
-        "stars7d": 76,
+        "stars": 50312,
+        "stars7d": 91,
         "source_url": "https://github.com/Aider-AI/aider",
         "source_date": null,
         "source_type": "repository",
@@ -2298,8 +2298,8 @@
         "match": [
           "continue"
         ],
-        "stars": 36587,
-        "stars7d": 51,
+        "stars": 36592,
+        "stars7d": 54,
         "source_url": "https://github.com/continuedev/continue",
         "source_date": null,
         "source_type": "repository",
@@ -2320,8 +2320,8 @@
         "match": [
           "qwen-code"
         ],
-        "stars": 31011,
-        "stars7d": 164,
+        "stars": 31038,
+        "stars7d": 166,
         "source_url": "https://github.com/QwenLM/qwen-code",
         "source_date": null,
         "source_type": "repository",
@@ -2342,8 +2342,8 @@
         "match": [
           "kimi-cli"
         ],
-        "stars": 11394,
-        "stars7d": -10,
+        "stars": 11395,
+        "stars7d": -6,
         "source_url": "https://github.com/MoonshotAI/kimi-cli",
         "source_date": null,
         "source_type": "repository",
