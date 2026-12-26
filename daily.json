@@ -1,7 +1,7 @@
 {
   "version": 1,
   "course_sources": [],
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "skills": [
     {
       "id": "rules_file",
@@ -1234,31 +1234,9 @@
         "match": [
           "cinetic"
         ],
-        "stars": 12828,
-        "stars7d": 9487,
+        "stars": 13372,
+        "stars7d": 8737,
         "source_url": "https://github.com/Leonxlnx/cinetic",
-        "source_date": null,
-        "source_type": "catalog",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "PopostAI/popost",
-        "url": "https://github.com/PopostAI/popost",
-        "tagline": {
-          "en": "Remake videos and create editable social image posts.",
-          "zh": "Remake videos and create editable social image posts."
-        },
-        "match": [
-          "popost"
-        ],
-        "stars": 11130,
-        "stars7d": 7101,
-        "source_url": "https://github.com/PopostAI/popost",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1278,9 +1256,31 @@
         "match": [
           "ui-ux-pro-max-skill"
         ],
-        "stars": 171563,
-        "stars7d": 6365,
+        "stars": 172361,
+        "stars7d": 6834,
         "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "source_date": null,
+        "source_type": "catalog",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "PopostAI/popost",
+        "url": "https://github.com/PopostAI/popost",
+        "tagline": {
+          "en": "Remake videos and create editable social image posts.",
+          "zh": "Remake videos and create editable social image posts."
+        },
+        "match": [
+          "popost"
+        ],
+        "stars": 11482,
+        "stars7d": 5876,
+        "source_url": "https://github.com/PopostAI/popost",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1300,8 +1300,8 @@
         "match": [
           "skills"
         ],
-        "stars": 357438,
-        "stars7d": 5944,
+        "stars": 357792,
+        "stars7d": 5192,
         "source_url": "https://github.com/mattpocock/skills",
         "source_date": null,
         "source_type": "catalog",
@@ -1322,8 +1322,8 @@
         "match": [
           "hyperframes"
         ],
-        "stars": 113799,
-        "stars7d": 3909,
+        "stars": 114152,
+        "stars7d": 3784,
         "source_url": "https://github.com/heygen-com/hyperframes",
         "source_date": null,
         "source_type": "catalog",
@@ -1344,31 +1344,9 @@
         "match": [
           "ponytail"
         ],
-        "stars": 219662,
-        "stars7d": 3889,
+        "stars": 219904,
+        "stars7d": 3588,
         "source_url": "https://github.com/DietrichGebert/ponytail",
-        "source_date": null,
-        "source_type": "catalog",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers",
-        "tagline": {
-          "en": "Plan engineering work and coordinate parallel agents.",
-          "zh": "Plan engineering work and coordinate parallel agents."
-        },
-        "match": [
-          "superpowers"
-        ],
-        "stars": 343681,
-        "stars7d": 3538,
-        "source_url": "https://github.com/obra/superpowers",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1388,9 +1366,31 @@
         "match": [
           "agentic-awesome-skills"
         ],
-        "stars": 55054,
-        "stars7d": 3346,
+        "stars": 55137,
+        "stars7d": 3315,
         "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+        "source_date": null,
+        "source_type": "catalog",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "tagline": {
+          "en": "Plan engineering work and coordinate parallel agents.",
+          "zh": "Plan engineering work and coordinate parallel agents."
+        },
+        "match": [
+          "superpowers"
+        ],
+        "stars": 343928,
+        "stars7d": 3245,
+        "source_url": "https://github.com/obra/superpowers",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1410,8 +1410,8 @@
         "match": [
           "skills"
         ],
-        "stars": 14023,
-        "stars7d": 3189,
+        "stars": 14115,
+        "stars7d": 3159,
         "source_url": "https://github.com/MengTo/Skills",
         "source_date": null,
         "source_type": "catalog",
@@ -1432,9 +1432,31 @@
         "match": [
           "explainer-video"
         ],
-        "stars": 6426,
-        "stars7d": 2982,
+        "stars": 6603,
+        "stars7d": 2828,
         "source_url": "https://github.com/doorlessai/explainer-video",
+        "source_date": null,
+        "source_type": "catalog",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "tagline": {
+          "en": "Audit UX and refine frontend design.",
+          "zh": "Audit UX and refine frontend design."
+        },
+        "match": [
+          "impeccable"
+        ],
+        "stars": 131073,
+        "stars7d": 2745,
+        "source_url": "https://github.com/pbakaus/impeccable",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1454,34 +1476,12 @@
         "match": [
           "skills"
         ],
-        "stars": 212208,
-        "stars7d": 2951,
+        "stars": 212383,
+        "stars7d": 2686,
         "source_url": "https://github.com/anthropics/skills",
         "source_date": null,
         "source_type": "catalog",
         "task_category": "skills",
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "pbakaus/impeccable",
-        "url": "https://github.com/pbakaus/impeccable",
-        "tagline": {
-          "en": "Audit UX and refine frontend design.",
-          "zh": "Audit UX and refine frontend design."
-        },
-        "match": [
-          "impeccable"
-        ],
-        "stars": 130882,
-        "stars7d": 2922,
-        "source_url": "https://github.com/pbakaus/impeccable",
-        "source_date": null,
-        "source_type": "catalog",
-        "task_category": null,
         "compatibility": null,
         "caution": {
           "zh": "安装前请核对权限与来源",
@@ -1498,31 +1498,9 @@
         "match": [
           "taste-skill"
         ],
-        "stars": 133538,
-        "stars7d": 2782,
+        "stars": 133742,
+        "stars7d": 2545,
         "source_url": "https://github.com/Leonxlnx/taste-skill",
-        "source_date": null,
-        "source_type": "catalog",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "Graphify-Labs/graphify",
-        "url": "https://github.com/Graphify-Labs/graphify",
-        "tagline": {
-          "en": "Map codebases into navigable knowledge graphs.",
-          "zh": "Map codebases into navigable knowledge graphs."
-        },
-        "match": [
-          "graphify"
-        ],
-        "stars": 164923,
-        "stars7d": 2604,
-        "source_url": "https://github.com/Graphify-Labs/graphify",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1542,9 +1520,53 @@
         "match": [
           "lemo-opuscar"
         ],
-        "stars": 33286,
-        "stars7d": 2541,
+        "stars": 33460,
+        "stars7d": 2482,
         "source_url": "https://github.com/lemomo-ai/lemo-opuscar",
+        "source_date": null,
+        "source_type": "catalog",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "Graphify-Labs/graphify",
+        "url": "https://github.com/Graphify-Labs/graphify",
+        "tagline": {
+          "en": "Map codebases into navigable knowledge graphs.",
+          "zh": "Map codebases into navigable knowledge graphs."
+        },
+        "match": [
+          "graphify"
+        ],
+        "stars": 165098,
+        "stars7d": 2475,
+        "source_url": "https://github.com/Graphify-Labs/graphify",
+        "source_date": null,
+        "source_type": "catalog",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab",
+        "tagline": {
+          "en": "Research complex topics and build tailored websites.",
+          "zh": "Research complex topics and build tailored websites."
+        },
+        "match": [
+          "demolab"
+        ],
+        "stars": 10539,
+        "stars7d": 2425,
+        "source_url": "https://github.com/google-gemini/demolab",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1564,8 +1586,8 @@
         "match": [
           "humanizer"
         ],
-        "stars": 84404,
-        "stars7d": 2380,
+        "stars": 84565,
+        "stars7d": 2210,
         "source_url": "https://github.com/blader/humanizer",
         "source_date": null,
         "source_type": "catalog",
@@ -1586,31 +1608,9 @@
         "match": [
           "unslop"
         ],
-        "stars": 33784,
-        "stars7d": 2333,
+        "stars": 33964,
+        "stars7d": 2207,
         "source_url": "https://github.com/heydamir/unslop",
-        "source_date": null,
-        "source_type": "catalog",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "DeadInternetStudios/100x-engineer-skill",
-        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-        "tagline": {
-          "en": "Coding skill that builds and verifies features in small steps",
-          "zh": "Coding skill that builds and verifies features in small steps"
-        },
-        "match": [
-          "100x-engineer-skill"
-        ],
-        "stars": 9890,
-        "stars7d": 2120,
-        "source_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1630,8 +1630,8 @@
         "match": [
           "icm-architect"
         ],
-        "stars": 15478,
-        "stars7d": 2114,
+        "stars": 15598,
+        "stars7d": 2076,
         "source_url": "https://github.com/RinDig/icm-architect",
         "source_date": null,
         "source_type": "catalog",
@@ -1643,18 +1643,18 @@
         }
       },
       {
-        "name": "tt-a1i/archify",
-        "url": "https://github.com/tt-a1i/archify",
+        "name": "DeadInternetStudios/100x-engineer-skill",
+        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
         "tagline": {
-          "en": "Visualize system architecture and technical workflows.",
-          "zh": "Visualize system architecture and technical workflows."
+          "en": "Coding skill that builds and verifies features in small steps",
+          "zh": "Coding skill that builds and verifies features in small steps"
         },
         "match": [
-          "archify"
+          "100x-engineer-skill"
         ],
-        "stars": 114076,
-        "stars7d": 2034,
-        "source_url": "https://github.com/tt-a1i/archify",
+        "stars": 9996,
+        "stars7d": 2021,
+        "source_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
         "source_date": null,
         "source_type": "catalog",
         "task_category": null,
@@ -1676,8 +1676,8 @@
         "match": [
           "orca"
         ],
-        "stars": 213279,
-        "stars7d": 18910,
+        "stars": 215174,
+        "stars7d": 18589,
         "source_url": "https://github.com/stablyai/orca",
         "source_date": null,
         "source_type": "repository",
@@ -1698,8 +1698,8 @@
         "match": [
           "dsh-go"
         ],
-        "stars": 77524,
-        "stars7d": 13993,
+        "stars": 79871,
+        "stars7d": 14411,
         "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
         "source_date": null,
         "source_type": "repository",
@@ -1720,8 +1720,8 @@
         "match": [
           "freefall"
         ],
-        "stars": 43611,
-        "stars7d": 13212,
+        "stars": 44450,
+        "stars7d": 10795,
         "source_url": "https://github.com/walidboulanouar/freefall",
         "source_date": null,
         "source_type": "repository",
@@ -1742,8 +1742,8 @@
         "match": [
           "artex"
         ],
-        "stars": 52754,
-        "stars7d": 6639,
+        "stars": 53772,
+        "stars7d": 6965,
         "source_url": "https://github.com/BaaRai/ARTEX",
         "source_date": null,
         "source_type": "repository",
@@ -1764,8 +1764,8 @@
         "match": [
           "ecc"
         ],
-        "stars": 328869,
-        "stars7d": 4169,
+        "stars": 329696,
+        "stars7d": 4583,
         "source_url": "https://github.com/affaan-m/ECC",
         "source_date": null,
         "source_type": "repository",
@@ -1786,8 +1786,8 @@
         "match": [
           "omega"
         ],
-        "stars": 5772,
-        "stars7d": 3724,
+        "stars": 6285,
+        "stars7d": 4073,
         "source_url": "https://github.com/future-agi/omega",
         "source_date": null,
         "source_type": "repository",
@@ -1808,8 +1808,8 @@
         "match": [
           "hyperframes"
         ],
-        "stars": 113827,
-        "stars7d": 3712,
+        "stars": 114408,
+        "stars7d": 3839,
         "source_url": "https://github.com/heygen-com/hyperframes",
         "source_date": null,
         "source_type": "repository",
@@ -1830,8 +1830,8 @@
         "match": [
           "ponytail"
         ],
-        "stars": 219698,
-        "stars7d": 3699,
+        "stars": 220078,
+        "stars7d": 3485,
         "source_url": "https://github.com/DietrichGebert/ponytail",
         "source_date": null,
         "source_type": "repository",
@@ -1852,31 +1852,9 @@
         "match": [
           "vibe-trading"
         ],
-        "stars": 43719,
-        "stars7d": 3468,
+        "stars": 43935,
+        "stars7d": 3283,
         "source_url": "https://github.com/HKUDS/Vibe-Trading",
-        "source_date": null,
-        "source_type": "repository",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "sickn33/agentic-awesome-skills",
-        "url": "https://github.com/sickn33/agentic-awesome-skills",
-        "tagline": {
-          "en": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "zh": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
-        },
-        "match": [
-          "agentic-awesome-skills"
-        ],
-        "stars": 55058,
-        "stars7d": 3312,
-        "source_url": "https://github.com/sickn33/agentic-awesome-skills",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -1896,9 +1874,53 @@
         "match": [
           "deepseek-harness"
         ],
-        "stars": 300333,
-        "stars7d": 3120,
+        "stars": 300722,
+        "stars7d": 3128,
         "source_url": "https://github.com/deepseek-ai/deepseek-harness",
+        "source_date": null,
+        "source_type": "repository",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "tagline": {
+          "en": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "zh": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+        },
+        "match": [
+          "agentic-awesome-skills"
+        ],
+        "stars": 55207,
+        "stars7d": 3092,
+        "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+        "source_date": null,
+        "source_type": "repository",
+        "task_category": null,
+        "compatibility": null,
+        "caution": {
+          "zh": "安装前请核对权限与来源",
+          "en": "Check permissions and source before installing"
+        }
+      },
+      {
+        "name": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "tagline": {
+          "en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "zh": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+        },
+        "match": [
+          "agent-reach"
+        ],
+        "stars": 125069,
+        "stars7d": 2858,
+        "source_url": "https://github.com/Panniantong/Agent-Reach",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -1918,8 +1940,8 @@
         "match": [
           "taste-skill"
         ],
-        "stars": 133567,
-        "stars7d": 2570,
+        "stars": 133874,
+        "stars7d": 2525,
         "source_url": "https://github.com/Leonxlnx/taste-skill",
         "source_date": null,
         "source_type": "repository",
@@ -1940,31 +1962,9 @@
         "match": [
           "graphify"
         ],
-        "stars": 164950,
-        "stars7d": 2492,
+        "stars": 165248,
+        "stars7d": 2453,
         "source_url": "https://github.com/Graphify-Labs/graphify",
-        "source_date": null,
-        "source_type": "repository",
-        "task_category": null,
-        "compatibility": null,
-        "caution": {
-          "zh": "安装前请核对权限与来源",
-          "en": "Check permissions and source before installing"
-        }
-      },
-      {
-        "name": "shanraisshan/claude-code-best-practice",
-        "url": "https://github.com/shanraisshan/claude-code-best-practice",
-        "tagline": {
-          "en": "from vibe coding to agentic engineering - practice makes claude perfect",
-          "zh": "from vibe coding to agentic engineering - practice makes claude perfect"
-        },
-        "match": [
-          "claude-code-best-practice"
-        ],
-        "stars": 75880,
-        "stars7d": 2395,
-        "source_url": "https://github.com/shanraisshan/claude-code-best-practice",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -1984,8 +1984,8 @@
         "match": [
           "firecrawl"
         ],
-        "stars": 224004,
-        "stars7d": 2299,
+        "stars": 224305,
+        "stars7d": 2329,
         "source_url": "https://github.com/firecrawl/firecrawl",
         "source_date": null,
         "source_type": "repository",
@@ -2006,8 +2006,8 @@
         "match": [
           "dsh-our-free-model"
         ],
-        "stars": 101835,
-        "stars7d": 2154,
+        "stars": 102147,
+        "stars7d": 2207,
         "source_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "source_date": null,
         "source_type": "repository",
@@ -2028,8 +2028,8 @@
         "match": [
           "magpie"
         ],
-        "stars": 52282,
-        "stars7d": 2057,
+        "stars": 52557,
+        "stars7d": 2073,
         "source_url": "https://github.com/yetone/magpie",
         "source_date": null,
         "source_type": "repository",
@@ -2041,18 +2041,18 @@
         }
       },
       {
-        "name": "NousResearch/hermes-agent",
-        "url": "https://github.com/NousResearch/hermes-agent",
+        "name": "shanraisshan/claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
         "tagline": {
-          "en": "The agent that grows with you",
-          "zh": "The agent that grows with you"
+          "en": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "zh": "from vibe coding to agentic engineering - practice makes claude perfect"
         },
         "match": [
-          "hermes-agent"
+          "claude-code-best-practice"
         ],
-        "stars": 276215,
-        "stars7d": 1972,
-        "source_url": "https://github.com/NousResearch/hermes-agent",
+        "stars": 76140,
+        "stars7d": 2069,
+        "source_url": "https://github.com/shanraisshan/claude-code-best-practice",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -2072,8 +2072,8 @@
         "match": [
           "archify"
         ],
-        "stars": 114083,
-        "stars7d": 1944,
+        "stars": 114390,
+        "stars7d": 1994,
         "source_url": "https://github.com/tt-a1i/archify",
         "source_date": null,
         "source_type": "repository",
@@ -2085,18 +2085,18 @@
         }
       },
       {
-        "name": "Panniantong/Agent-Reach",
-        "url": "https://github.com/Panniantong/Agent-Reach",
+        "name": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
         "tagline": {
-          "en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-          "zh": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+          "en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "zh": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
         },
         "match": [
-          "agent-reach"
+          "last30days-skill"
         ],
-        "stars": 123632,
-        "stars7d": 1690,
-        "source_url": "https://github.com/Panniantong/Agent-Reach",
+        "stars": 87838,
+        "stars7d": 1946,
+        "source_url": "https://github.com/mvanhorn/last30days-skill",
         "source_date": null,
         "source_type": "repository",
         "task_category": null,
@@ -2109,7 +2109,7 @@
     ],
     "rotate": false,
     "source": "The Skill Leaderboard · GitHub",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-27",
     "origin": "public",
     "product": [
       {
@@ -2122,8 +2122,8 @@
         "match": [
           "opencode"
         ],
-        "stars": 236317,
-        "stars7d": 2094,
+        "stars": 236616,
+        "stars7d": 2100,
         "source_url": "https://github.com/anomalyco/opencode",
         "source_date": null,
         "source_type": "repository",
@@ -2144,8 +2144,8 @@
         "match": [
           "claude-code"
         ],
-        "stars": 160449,
-        "stars7d": 833,
+        "stars": 160567,
+        "stars7d": 812,
         "source_url": "https://github.com/anthropics/claude-code",
         "source_date": null,
         "source_type": "repository",
@@ -2166,8 +2166,8 @@
         "match": [
           "codex"
         ],
-        "stars": 140051,
-        "stars7d": 981,
+        "stars": 140152,
+        "stars7d": 958,
         "source_url": "https://github.com/openai/codex",
         "source_date": null,
         "source_type": "repository",
@@ -2188,8 +2188,8 @@
         "match": [
           "gemini-cli"
         ],
-        "stars": 110267,
-        "stars7d": 208,
+        "stars": 110282,
+        "stars7d": 186,
         "source_url": "https://github.com/google-gemini/gemini-cli",
         "source_date": null,
         "source_type": "repository",
@@ -2210,8 +2210,8 @@
         "match": [
           "openhands"
         ],
-        "stars": 96380,
-        "stars7d": 539,
+        "stars": 96431,
+        "stars7d": 540,
         "source_url": "https://github.com/OpenHands/OpenHands",
         "source_date": null,
         "source_type": "repository",
@@ -2232,8 +2232,8 @@
         "match": [
           "cline"
         ],
-        "stars": 72356,
-        "stars7d": 85,
+        "stars": 72374,
+        "stars7d": 126,
         "source_url": "https://github.com/cline/cline",
         "source_date": null,
         "source_type": "repository",
@@ -2254,8 +2254,8 @@
         "match": [
           "goose"
         ],
-        "stars": 58235,
-        "stars7d": 374,
+        "stars": 58260,
+        "stars7d": 362,
         "source_url": "https://github.com/aaif-goose/goose",
         "source_date": null,
         "source_type": "repository",
@@ -2276,8 +2276,8 @@
         "match": [
           "aider"
         ],
-        "stars": 50604,
-        "stars7d": 82,
+        "stars": 50613,
+        "stars7d": 79,
         "source_url": "https://github.com/Aider-AI/aider",
         "source_date": null,
         "source_type": "repository",
@@ -2298,8 +2298,8 @@
         "match": [
           "continue"
         ],
-        "stars": 36731,
-        "stars7d": 29,
+        "stars": 36738,
+        "stars7d": 40,
         "source_url": "https://github.com/continuedev/continue",
         "source_date": null,
         "source_type": "repository",
@@ -2320,8 +2320,8 @@
         "match": [
           "qwen-code"
         ],
-        "stars": 31587,
-        "stars7d": 120,
+        "stars": 31602,
+        "stars7d": 119,
         "source_url": "https://github.com/QwenLM/qwen-code",
         "source_date": null,
         "source_type": "repository",
@@ -2342,7 +2342,7 @@
         "match": [
           "kimi-cli"
         ],
-        "stars": 11371,
+        "stars": 11370,
         "stars7d": -4,
         "source_url": "https://github.com/MoonshotAI/kimi-cli",
         "source_date": null,
